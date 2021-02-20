@@ -1,1 +1,1 @@
-Documentation will be transferred from [README.md](https://github.com/RimantasGalvonas/Arma-3-AI-vs-AI-Battle-Scenario-Template#arma-3-ai-vs-ai-battle-scenario-template) to this wiki sometime later.
+Documentation will be transferred from [README.md](https://github.com/RimantasGalvonas/Arma-3-AI-vs-AI-Battle-Scenario-Template#readme) to this wiki sometime later.
