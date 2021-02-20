@@ -5,4 +5,4 @@
 5. Extract its contents to your mission's folder.
 6. Go back to Arma, save and reopen the mission (**Scenario > Open...**), press PLAY SCENARIO.
 7. If done correctly, you should see a hint confirming that the installation was successful.
-8. Follow the **Mission Setup** instructions below.
+8. Follow the [**Mission Setup** instructions](https://github.com/RimantasGalvonas/Arma-3-AI-vs-AI-Battle-Scenario-Template/wiki/Mission-Setup).
