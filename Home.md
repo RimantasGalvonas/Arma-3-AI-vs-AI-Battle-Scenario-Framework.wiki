@@ -1,1 +1,1 @@
-Welcome to the Arma-3-AI-vs-AI-Battle-Scenario-Template wiki!
+Documentation will be transferred from Readme.md to this wiki sometime later.
